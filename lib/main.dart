@@ -148,7 +148,7 @@ class ProfilePage extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         const Text(
-          'Nguyễn Hữu Diệu Ly',
+          'Alex Rivers',
           style: TextStyle(
             fontSize: 24,
             fontWeight: FontWeight.w700,
@@ -157,7 +157,7 @@ class ProfilePage extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         const Text(
-          'MSSV: 2380601309',
+          'Lead Mobile Engineer',
           style: TextStyle(
             fontSize: 15,
             fontWeight: FontWeight.w500,
